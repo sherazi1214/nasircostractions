@@ -1,0 +1,7 @@
+node_modules
+.next
+.env.local
+data/site.json
+data/uploads/*
+!data/uploads/.gitkeep
+*.tsbuildinfo
